@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Web Developer Portfolio</title>
+    <meta
+      name="description"
+      content="A clean, neural-inspired portfolio for showcasing modern web applications and engineering craft."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="neural-bg" aria-hidden="true">
+      <span class="node node-1"></span>
+      <span class="node node-2"></span>
+      <span class="node node-3"></span>
+      <span class="node node-4"></span>
+      <span class="node node-5"></span>
+      <span class="node node-6"></span>
+      <span class="link link-1"></span>
+      <span class="link link-2"></span>
+      <span class="link link-3"></span>
+      <span class="link link-4"></span>
+    </div>
+
+    <header class="topbar">
+      <div class="brand">YN</div>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="kicker">Developer Portfolio</p>
+        <h1>
+          Building thoughtful web products with a
+          <span>clean engineering aesthetic</span>.
+        </h1>
+        <p class="intro">
+          I design and ship polished web apps that balance performance,
+          usability, and strong technical architecture. This site uses a
+          white-and-blue neural motif to represent connected systems, clear
+          thinking, and iterative product development.
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Get In Touch</a>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-head">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Applications built with product and scale in mind</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="card">
+            <h3>Realtime Team Dashboard</h3>
+            <p>
+              Operational dashboard with role-based access, websocket updates,
+              and an analytics layer for business KPIs.
+            </p>
+            <ul>
+              <li>React + TypeScript</li>
+              <li>Node API + Postgres</li>
+              <li>CI/CD + observability</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Headless Commerce Storefront</h3>
+            <p>
+              Performance-first storefront integrating modern CMS content,
+              product search, and a streamlined checkout flow.
+            </p>
+            <ul>
+              <li>Next.js + ISR</li>
+              <li>Composable integrations</li>
+              <li>Core Web Vitals optimized</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Workflow Automation Portal</h3>
+            <p>
+              Internal platform that reduced repetitive operations by automating
+              approvals, notifications, and reporting.
+            </p>
+            <ul>
+              <li>Vue + component library</li>
+              <li>Serverless jobs</li>
+              <li>Audit-safe event logging</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div>
+          <p class="eyebrow">Approach</p>
+          <h2>Developer taste: clarity over clutter</h2>
+        </div>
+        <p>
+          My work style blends pragmatic engineering with design sensitivity. I
+          care about readable systems, maintainable codebases, and interfaces
+          that feel precise. I thrive where product thinking and technical depth
+          overlap.
+        </p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>Let’s build something meaningful.</h2>
+      <p>
+        Ready to collaborate on your next application? Reach me at
+        <a href="mailto:you@example.com">you@example.com</a>
+      </p>
+    </footer>
+  </body>
+</html>
